@@ -1,0 +1,14 @@
+{
+  "name": "meetmind-ai",
+  "version": "1.0.0",
+  "description": "MeetMind AI – AI Powered Meeting Summarization and Task Tracking System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
